@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """The Solana One-Liner Open — one-line entry.
+The line imagines peer-to-peer solar energy traded on Solana.
+Speed matters: the sale must settle before the cloud passes.
 
 Writes exactly one line to $MAKEFUN_OUTPUT_DIR/entry.txt
 (fallback /output/entry.txt):
